@@ -42,7 +42,6 @@ There are 4 endings. Try to get the best one.
 
 ## Saving
 You can save in 3 slots. The files are slot1.sav, slot2.sav and slot3.sav. They are saved in the folder where you run the game.
-Saves from my old game (Dungeon Master) do not work.
 
 ## Files
 - main.cpp - starts the game
